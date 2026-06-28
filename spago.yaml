@@ -1,0 +1,19 @@
+package:
+  dependencies:
+    - bifunctors
+    - catenable-lists
+    - console
+    - effect
+    - free
+    - js-uri
+    - ordered-collections
+    - prelude
+    - strings
+    - test-unit
+    - transformers
+    - tuples
+  name: smolder
+workspace:
+  extraPackages: {}
+  packageSet:
+    registry: 77.6.0

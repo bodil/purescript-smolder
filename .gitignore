@@ -6,3 +6,5 @@
 /.psc-package
 /.pulp-cache
 .psc-ide-port
+.spago/
+.psci_modules/
