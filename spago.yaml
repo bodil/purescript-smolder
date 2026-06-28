@@ -16,4 +16,4 @@ package:
 workspace:
   extraPackages: {}
   packageSet:
-    url: https://raw.githubusercontent.com/purescript/package-sets/psc-0.15.15-20260523/packages.json
+    registry: 77.6.0
